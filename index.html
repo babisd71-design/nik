@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <title>Νίκα: Πόλη σε Πολιορκία</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+
+    <header>
+        <h1>Νίκα: Πόλη σε Πολιορκία - Η Στάση του 532 μ.Χ.</h1>
+        <div id="resources">
+            <span id="gold">💰 Χρυσός: 0</span> |
+            <span id="prestige">👑 Γόητρο: 0%</span> |
+            <span id="wave">🌊 Κύμα: 0 / 10</span>
+        </div>
+    </header>
+
+    <main>
+        <div id="game-map">
+            <div id="hippodrome" class="building enemy-spawn">Ιππόδρομος (Σημείο Εκκίνησης)</div>
+            <div id="palace" class="building" data-health="100">Μέγα Παλάτιον (100% Ζωή)</div>
+            <div id="hagia-sophia" class="building" data-health="100">Αγία Σοφία (100% Ζωή)</div>
+            <div id="agora" class="building" data-health="100">Αγορά (100% Ζωή)</div>
+            
+            <div id="message-overlay" style="display:none;"></div>
+        </div>
+
+        <aside id="controls">
+            <h2>Διαχείριση Μονάδων (Κλικ στον Χάρτη)</h2>
+            <button id="deploy-guard" data-type="guard" data-cost="100">🛡️ Φρουροί (100 Χρυσός)</button>
+            <button id="deploy-militia" data-type="militia" data-cost="50">👥 Πολιτοφύλακες (50 Χρυσός)</button>
+
+            <h2>Ειδικές Ικανότητες</h2>
+            <button id="ability-theodora" data-cost="500">👑 Συμβουλή Θεοδώρας (500 Χρυσός)</button>
+            <button id="ability-suppression" disabled>🔥 Τελική Καταστολή</button>
+        </aside>
+    </main>
+
+    <div id="log">
+        <h3>Γεγονότα</h3>
+    </div>
+
+    <footer>
+        <button onclick="startGame()">▶️ Έναρξη Στάσης</button>
+    </footer>
+
+    <script src="game.js"></script> 
+</body>
+</html>
